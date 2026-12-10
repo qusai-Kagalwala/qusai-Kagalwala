@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Qusai Kagalwala 👋
 
-<!--
-**qusai-Kagalwala/qusai-Kagalwala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer in Mumbai building **business systems**, **practical AI integrations**, and **offline-first apps** across Web, Windows, and Android.
 
-Here are some ideas to get you started:
+- 🏆 **4x Winner** — [Hackathon / Competition 1], [Competition 2], [Competition 3], [Competition 4]
+- 🛠️ **Core Stack:** React, JavaScript, React Native, Node.js, Python, PySide6, PostgreSQL, SQLite
+- 🌐 **Portfolio:** [qusai-kagalwala.github.io](https://qusai-kagalwala.github.io/) · **LinkedIn:** [in/qusai-kagalwala](https://www.linkedin.com/in/qusai-kagalwala)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Builds
+
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **[Cue](https://github.com/qusai-Kagalwala/cue)** | Interactive AI prompt trainer that teaches clear, economical prompting | React · Gemini Flash |
+| **[Docly](https://github.com/qusai-Kagalwala/docly)** | Offline Windows desktop utility preparing photos, signatures & PDFs for Indian exam/gov portals (SSC, UPSC, NTA) | Python · PySide6 |
+| **[Hisaab](https://github.com/qusai-Kagalwala/hisaab)** | Offline-first personal finance tracker with 3-tap logging, buckets, and an optional AI money assistant | React Native · SQLite |
