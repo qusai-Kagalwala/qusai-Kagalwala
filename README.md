@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/qusai-kagalwala"><img src="https://img.shields.io/badge/LinkedIn-in%2Fqusai--kagalwala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=qusai-Kagalwala&label=Profile%20Views&color=58a6ff&style=for-the-badge" alt="Profile Views" />
   <br><br>
-  <img src="assets/hero.svg" alt="qusai." width="100%" />
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/main/assets/hero.svg?v=2" alt="qusai." width="100%" />
 </div>
 
 <table>
