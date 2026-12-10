@@ -28,7 +28,7 @@ Sketches : 40 pages+
 </table>
 </td>
 <td width="55%" valign="middle" align="center">
-<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/dabb8cd66c8106250a906e3524214e10b6ee4ae9/assets/app-icons.svg" width="100%" alt="store, web and apk app icons" />
+<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/bb5cfcee7d5f2c45952c1bca6e80e19a466f4f79/assets/platforms.svg" width="300" alt="store, web and apk" />
 </td>
 </tr>
 </table>
