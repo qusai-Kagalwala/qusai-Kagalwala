@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" role="img" aria-label="Store, web and apk app icons">
+<defs>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f9bff"/><stop offset="1" stop-color="#6d3df0"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6d0"/><stop offset="1" stop-color="#1f6feb"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ee06a"/><stop offset="1" stop-color="#0f9d8a"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="s" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000" flood-opacity=".5"/></filter>
+<clipPath id="t"><rect width="120" height="120" rx="30"/></clipPath>
+<g id="shine"><rect x="-60" y="-10" width="40" height="150" fill="url(#sh)" transform="rotate(20 60 60)"><animate attributeName="x" values="-60;190;190" keyTimes="0;.35;1" dur="4s" repeatCount="indefinite"/></rect></g>
+</defs>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#8b949e" text-anchor="middle">
+<!-- store -->
+<g transform="translate(20 14)"><animateTransform attributeName="transform" type="translate" values="20 14;20 8;20 14" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" keyTimes="0;.5;1"/>
+<g filter="url(#s)"><rect width="120" height="120" rx="30" fill="url(#a)"/></g>
+<g clip-path="url(#t)"><rect width="120" height="62" fill="url(#g)"/><use href="#shine"/></g>
+<path d="M40 48h40l5 40a8 8 0 0 1-8 9H43a8 8 0 0 1-8-9z" fill="#fff"/>
+<path d="M48 50v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<path d="M60 62v22M49 73h22" stroke="#6d3df0" stroke-width="5" stroke-linecap="round" opacity=".55"/></g>
+<text x="80" y="168">windows store</text>
+<!-- web -->
+<g transform="translate(160 14)"><animateTransform attributeName="transform" type="translate" values="160 14;160 8;160 14" dur="3.2s" begin=".5s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" keyTimes="0;.5;1"/>
+<g filter="url(#s)"><rect width="120" height="120" rx="30" fill="url(#b)"/></g>
+<g clip-path="url(#t)"><rect width="120" height="62" fill="url(#g)"/><use href="#shine"/></g>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><circle cx="60" cy="60" r="31"/>
+<ellipse cx="60" cy="60" rx="14" ry="31"><animate attributeName="rx" values="31;0;31" dur="4s" repeatCount="indefinite"/></ellipse>
+<path d="M30 48h60M30 72h60" stroke-width="4"/></g></g>
+<text x="220" y="168">web</text>
+<!-- apk -->
+<g transform="translate(300 14)"><animateTransform attributeName="transform" type="translate" values="300 14;300 8;300 14" dur="3.2s" begin="1s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" keyTimes="0;.5;1"/>
+<g filter="url(#s)"><rect width="120" height="120" rx="30" fill="url(#c)"/></g>
+<g clip-path="url(#t)"><rect width="120" height="62" fill="url(#g)"/><use href="#shine"/></g>
+<rect x="38" y="24" width="44" height="74" rx="10" fill="#fff"/>
+<rect x="52" y="30" width="16" height="4" rx="2" fill="#0f9d8a" opacity=".5"/>
+<g stroke="#0f9d8a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M60 46v24m-11-9 11 11 11-11"><animateTransform attributeName="transform" type="translate" values="0 -3;0 3;0 -3" dur="1.6s" repeatCount="indefinite"/></path></g></g>
+<text x="360" y="168">apk</text>
+</g></svg>
