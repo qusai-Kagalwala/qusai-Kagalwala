@@ -1,13 +1,10 @@
 <div align="center">
-  <a href="https://qusai-kagalwala.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=45&lines=I+build+tools+teams+use+every+day;Offline-first.+AI-assisted.+Tested.;From+helpdesks+to+Android+apps;Always+learning+something+new+%E2%9C%A8" alt="Typing SVG" />
-  </a>
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/headline.svg" width="100%" alt="headline" />
   <br>
-  <a href="https://qusai-kagalwala.github.io/"><img src="https://img.shields.io/badge/Portfolio-qusai--kagalwala.github.io-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" /></a>
-  <a href="https://www.linkedin.com/in/qusai-kagalwala"><img src="https://img.shields.io/badge/LinkedIn-in%2Fqusai--kagalwala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=qusai-Kagalwala&label=Profile%20Views&color=58a6ff&style=for-the-badge" alt="Profile Views" />
-  <br><br>
-  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/31ada6a007d6af93eee14d6cad6ec688471a8021/assets/hero.svg" alt="qusai." width="100%" />
+
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/hero.svg" alt="qusai." width="100%" />
+  <br>
+  <sub><a href="https://qusai-kagalwala.github.io/"><b>Portfolio ↗</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/qusai-kagalwala"><b>LinkedIn ↗</b></a></sub>
 </div>
 
 <table>
