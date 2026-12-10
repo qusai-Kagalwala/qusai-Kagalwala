@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/98a7bbc99ead4fd4bb9e1c5ddfec2837e670dc0d/assets/headline.svg" width="100%" alt="headline" />
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/headline.svg" width="100%" alt="headline" />
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/hero.svg" alt="ship it." width="100%" />
   <br>
-
-  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/98a7bbc99ead4fd4bb9e1c5ddfec2837e670dc0d/assets/hero.svg" alt="qusai." width="100%" />
-  <br>
-  <a href="https://qusai-kagalwala.github.io/"><b>Portfolio ↗</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/qusai-kagalwala"><b>LinkedIn ↗</b></a>
+  <a href="https://qusai-kagalwala.github.io/"><img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/pill-portfolio.svg" height="36" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/qusai-kagalwala"><img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/pill-linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/pill-status.svg" height="36" alt="Open to junior roles" />
 </div>
 
 <table>
@@ -27,8 +27,9 @@
 </table>
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/output/hud.svg" width="100%" alt="contribution score" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/output/github-snake.svg" width="100%" />
   </picture>
 </div>

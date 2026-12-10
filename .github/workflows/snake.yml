@@ -1,4 +1,4 @@
-name: Generate snake animation
+name: Generate snake and score
 on:
   schedule:
     - cron: "0 */12 * * *"
@@ -11,12 +11,18 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+      - name: Build score panel
+        run: python3 scripts/hud.py dist/hud.svg
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
