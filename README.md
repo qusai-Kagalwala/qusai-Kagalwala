@@ -18,7 +18,7 @@
 <pre>
 qusai@mumbai:~$ now
 --------------------------
-Building : 3D browser game
+Building : capstone project
 Collects : security certs
 Off-duty : photos &amp; paint
 Sketches : 40 pages+
@@ -27,8 +27,8 @@ Sketches : 40 pages+
 </tr>
 </table>
 </td>
-<td width="170" valign="middle" align="center">
-<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/a22e405c05681c82890b16f6326e68d50be95e5d/assets/globe.svg" width="170" alt="rotating ASCII globe" />
+<td width="55%" valign="middle" align="center">
+<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/d5c59f9237877278123478ca0942bce99bcdc7aa/assets/trio.svg" width="100%" alt="rotating desktop, web and android icons" />
 </td>
 </tr>
 </table>
