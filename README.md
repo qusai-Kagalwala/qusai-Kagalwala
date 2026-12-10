@@ -30,9 +30,9 @@ Sketches : 40 pages+
 <td width="55%" valign="middle" align="center">
 <table>
 <tr>
-<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=cs,electron&theme=dark&perline=2" width="96" /><br /><sub>windows store</sub></td>
-<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=react,nodejs&theme=dark&perline=2" width="96" /><br /><sub>web</sub></td>
-<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=kotlin,flutter&theme=dark&perline=2" width="96" /><br /><sub>apk</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=cs,electron&theme=dark&perline=2" width="64" /><br /><sub>windows store</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=react,nodejs&theme=dark&perline=2" width="64" /><br /><sub>web</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=kotlin,flutter&theme=dark&perline=2" width="64" /><br /><sub>apk</sub></td>
 </tr>
 </table>
 </td>
