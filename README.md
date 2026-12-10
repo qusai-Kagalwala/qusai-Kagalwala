@@ -10,25 +10,25 @@
 
 <table>
 <tr>
-<td width="62%" valign="middle">
+<td valign="middle">
 <table>
 <tr>
-<td valign="middle"><img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/a22e405c05681c82890b16f6326e68d50be95e5d/assets/qk.svg" width="230" alt="3D QK" /></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/a22e405c05681c82890b16f6326e68d50be95e5d/assets/qk.svg" width="140" alt="3D QK" /></td>
 <td valign="middle">
 <pre>
 qusai@mumbai:~$ now
------------------------------
-Building  : a 3D multiplayer game
-Collecting: security certs, slowly
-Off-duty  : photos &amp; paintings
-Sketches  : 40 pages and counting
+--------------------------
+Building : 3D browser game
+Collects : security certs
+Off-duty : photos &amp; paint
+Sketches : 40 pages+
 </pre>
 </td>
 </tr>
 </table>
 </td>
-<td width="38%" valign="middle" align="center">
-<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/a22e405c05681c82890b16f6326e68d50be95e5d/assets/globe.svg" width="100%" alt="rotating ASCII globe" />
+<td width="170" valign="middle" align="center">
+<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/a22e405c05681c82890b16f6326e68d50be95e5d/assets/globe.svg" width="170" alt="rotating ASCII globe" />
 </td>
 </tr>
 </table>
