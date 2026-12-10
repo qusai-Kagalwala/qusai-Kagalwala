@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/headline.svg" width="100%" alt="headline" />
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/98a7bbc99ead4fd4bb9e1c5ddfec2837e670dc0d/assets/headline.svg" width="100%" alt="headline" />
   <br>
 
-  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/HASH/assets/hero.svg" alt="qusai." width="100%" />
+  <img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/98a7bbc99ead4fd4bb9e1c5ddfec2837e670dc0d/assets/hero.svg" alt="qusai." width="100%" />
   <br>
   <sub><a href="https://qusai-kagalwala.github.io/"><b>Portfolio ↗</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/qusai-kagalwala"><b>LinkedIn ↗</b></a></sub>
 </div>
