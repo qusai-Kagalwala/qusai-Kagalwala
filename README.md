@@ -28,7 +28,13 @@ Sketches : 40 pages+
 </table>
 </td>
 <td width="55%" valign="middle" align="center">
-<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/bb5cfcee7d5f2c45952c1bca6e80e19a466f4f79/assets/platforms.svg" width="300" alt="store, web and apk" />
+<table>
+<tr>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=cs,electron&theme=dark&perline=2" width="96" /><br /><sub>windows store</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=react,nodejs&theme=dark&perline=2" width="96" /><br /><sub>web</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=kotlin,flutter&theme=dark&perline=2" width="96" /><br /><sub>apk</sub></td>
+</tr>
+</table>
 </td>
 </tr>
 </table>
