@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://qusai-kagalwala.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=45&lines=Hi%2C+I'm+Qusai+Kagalwala+%F0%9F%91%8B;Offline-First+Apps+%26+Business+Systems;Practical+AI+Integrations+(Web+%C2%B7+Win+%C2%B7+Android);4x+Hackathon+%26+Competition+Winner+%F0%9F%8F%86" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=45&lines=I+build+tools+teams+use+every+day;Offline-first.+AI-assisted.+Tested.;From+helpdesks+to+Android+apps;Always+learning+something+new+%E2%9C%A8" alt="Typing SVG" />
   </a>
   <br>
   <a href="https://qusai-kagalwala.github.io/"><img src="https://img.shields.io/badge/Portfolio-qusai--kagalwala.github.io-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" /></a>
@@ -13,18 +13,18 @@
 <table>
 <tr>
 <td width="50%" valign="middle" align="center">
-<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,cs,java,c,bash,react,vite,tailwind,figma&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,cs,java,c,bash,react,vite,tailwind,figma&theme=dark&perline=7" width="250" />
 </td>
 <td width="50%" valign="middle" align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,postgres,mongodb,sqlite,pytorch,pandas,androidstudio,electron,git,vscode,docker&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,postgres,mongodb,sqlite,pytorch,pandas,androidstudio,electron,git,vscode,docker&theme=dark&perline=7" width="250" />
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<img src="https://streak-stats.demolab.com/?user=qusai-Kagalwala&theme=tokyonight&hide_border=true" height="130" />
+<img src="https://streak-stats.demolab.com/?user=qusai-Kagalwala&theme=tokyonight&hide_border=true" width="100%" />
 </td>
 <td width="50%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=qusai-Kagalwala&theme=tokyonight" height="130" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=qusai-Kagalwala&theme=tokyonight" width="100%" />
 </td>
 </tr>
 </table>
