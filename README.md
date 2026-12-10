@@ -28,7 +28,7 @@ Sketches : 40 pages+
 </table>
 </td>
 <td width="55%" valign="middle" align="center">
-<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/d5c59f9237877278123478ca0942bce99bcdc7aa/assets/trio.svg" width="100%" alt="rotating desktop, web and android icons" />
+<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/0e9d6929eb2471b11d8e8dfe8eee7903adafff8c/assets/trio2.svg" width="100%" alt="rotating store, web and apk icons" />
 </td>
 </tr>
 </table>
