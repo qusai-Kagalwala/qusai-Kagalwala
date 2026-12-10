@@ -13,7 +13,7 @@
 <td valign="middle">
 <table>
 <tr>
-<td valign="middle"><img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/a22e405c05681c82890b16f6326e68d50be95e5d/assets/qk.svg" width="140" alt="3D QK" /></td>
+<td valign="middle"><img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/a22e405c05681c82890b16f6326e68d50be95e5d/assets/qk.svg" width="175" alt="3D QK" /></td>
 <td valign="middle">
 <pre>
 qusai@mumbai:~$ now
@@ -28,7 +28,7 @@ Sketches : 40 pages+
 </table>
 </td>
 <td width="55%" valign="middle" align="center">
-<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/0e9d6929eb2471b11d8e8dfe8eee7903adafff8c/assets/trio2.svg" width="100%" alt="rotating store, web and apk icons" />
+<img src="https://raw.githubusercontent.com/qusai-Kagalwala/qusai-Kagalwala/a5b2aa21e7f16ac904bc79b0ba0e538ea953d678/assets/trio3.svg" width="100%" alt="rotating store, web and apk icons" />
 </td>
 </tr>
 </table>
